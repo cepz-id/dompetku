@@ -1,0 +1,10 @@
+{
+  "name": "DompetKu — Catatan Keuangan Harian",
+  "short_name": "DompetKu",
+  "id": "/dompetku/",
+  "start_url": "/dompetku/",
+  "scope": "/dompetku/",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#147a5b"
+}

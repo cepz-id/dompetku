@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DompetKu — Catatan Keuangan Harian</title>
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="manifest" href="/dompetku/manifest.webmanifest" />
+<meta name="theme-color" content="#147a5b" />
 </head>
 <body>
   <div class="container">
@@ -69,5 +71,12 @@
   </div>
 
   <script src="js/script.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("/dompetku/sw.js", { scope: "/dompetku/" });
+    });
+  }
+</script>
 </body>
 </html>

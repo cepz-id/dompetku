@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DompetKu — Catatan Keuangan Harian</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>DompetKu</h1>
+      <p class="subtitle">Catatan Keuangan Harian</p>
+    </header>
+
+    <section class="balance-card">
+      <span>Saldo Saat Ini</span>
+      <h2 id="total-balance">Rp 0</h2>
+      <div class="summary">
+        <div class="summary-box income">
+          <span>Pemasukan</span>
+          <strong id="total-income">Rp 0</strong>
+        </div>
+        <div class="summary-box expense">
+          <span>Pengeluaran</span>
+          <strong id="total-expense">Rp 0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h3>Tambah Transaksi</h3>
+      <form id="transaction-form">
+        <div class="form-group">
+          <label for="description">Keterangan</label>
+          <input type="text" id="description" placeholder="Contoh: Makan siang" required />
+        </div>
+
+        <div class="form-group">
+          <label for="amount">Nominal (Rp)</label>
+          <input type="number" id="amount" placeholder="Contoh: 25000" min="1" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="type">Jenis</label>
+            <select id="type">
+              <option value="expense">Pengeluaran</option>
+              <option value="income">Pemasukan</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="date">Tanggal</label>
+            <input type="date" id="date" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit">Simpan Transaksi</button>
+      </form>
+    </section>
+
+    <section class="history-section">
+      <div class="history-header">
+        <h3>Riwayat Transaksi</h3>
+        <button id="clear-all" class="btn-clear">Hapus Semua</button>
+      </div>
+      <ul id="transaction-list" class="transaction-list"></ul>
+    </section>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
